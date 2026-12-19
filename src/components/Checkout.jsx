@@ -21,9 +21,9 @@ export default function Checkout() {
   const userProgressCtx = useContext(UserProgressContext);
 
   const { data, error, sendRequest, clearData } = useHttp(
-    'http://localhost:3000/orders',
-    requestConfig
-  );
+  'https://food-order-website-yb8e.onrender.com/orders',
+  requestConfig
+);
 
   const cartTotal = cartCtx.items.reduce(
     (totalPrice, item) => totalPrice + item.quantity * item.price,
